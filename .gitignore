@@ -1,0 +1,3 @@
+target/
+*.jar
+minikube-linux-amd64
